@@ -9,7 +9,7 @@
   "width": 320,
   "height": 320,
   "submittedAt": "2026-11-29T02:50:38.784Z",
-  "status": "pending",
+  "status": "approved",
   "sourceFormat": "livephoto-video",
   "motionSource": "uploaded-video",
   "sourceFilename": "pending/略略略-20261129025036201-1ac6b0d1.mp4",
@@ -17,5 +17,13 @@
   "motionVideoBytes": 329386,
   "conversionStatus": "ready",
   "generatedGifUrl": "https://raw.githubusercontent.com/MaddestAlistar/Icon-Review-Queue/main/pending/略略略-20261129025036201-1ac6b0d1.gif",
-  "convertedAt": "2026-11-29T02:51:39.194942+00:00"
+  "convertedAt": "2026-11-29T02:51:39.194942+00:00",
+  "publishedName": "略略略动态 01",
+  "publishedFilename": "icons/liangyou/submission-20261129025036201-1ac6b0d1-animated.gif",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261129025036201-1ac6b0d1-animated.gif",
+  "publishedAt": "2026-11-29T02:52:42.035Z",
+  "publishedCommit": "45ae8a9064113571ea4acde48573590c5457261e",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-11-29T02:52:47.298Z",
+  "reviewedAt": "2026-11-29T02:52:47.298Z"
 }

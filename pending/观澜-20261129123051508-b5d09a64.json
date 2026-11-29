@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-11-29T12:30:54.617Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "观澜",
+  "publishedFilename": "icons/liangyou/submission-20261129123051508-b5d09a64.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261129123051508-b5d09a64.png",
+  "publishedAt": "2026-11-29T12:31:58.542Z",
+  "publishedCommit": "949389879405e6e06735bc4b34e149cf48dda42f",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-11-29T12:32:03.761Z",
+  "reviewedAt": "2026-11-29T12:32:03.761Z"
 }

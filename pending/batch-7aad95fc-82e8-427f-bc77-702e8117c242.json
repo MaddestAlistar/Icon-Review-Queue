@@ -11,6 +11,14 @@
   "batchId": "a57d8990-92d1-4612-acac-5e688202a58b",
   "namesConfirmed": true,
   "imageDigest": "a3d52e791fad22c89e52def96c3a92ca8e7612a0cec0f3ec970d0647b6822244",
-  "status": "pending",
-  "submittedAt": "2026-12-02T16:00:57.631Z"
+  "status": "approved",
+  "submittedAt": "2026-12-02T16:00:57.631Z",
+  "publishedName": "奴龙nulong 03",
+  "publishedFilename": "icons/liangyou/submission-batch-7aad95fc-82e8-427f-bc77-702e8117c242.jpeg",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-batch-7aad95fc-82e8-427f-bc77-702e8117c242.jpeg",
+  "publishedAt": "2026-12-02T16:09:14.036Z",
+  "publishedCommit": "58b48db03d267ddee637fafd05556525b0089daa",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-02T16:09:20.968Z",
+  "reviewedAt": "2026-12-02T16:09:20.968Z"
 }

@@ -4,10 +4,10 @@
   "author": "黄豆",
   "kind": "动态",
   "notes": "",
-  "filename": "pending/星幕-20261204111656343-1b7bb75f.mp4",
-  "bytes": 219256,
-  "width": 0,
-  "height": 0,
+  "filename": "pending/星幕-20261204111656343-1b7bb75f.gif",
+  "bytes": 965626,
+  "width": 320,
+  "height": 320,
   "submittedAt": "2026-12-04T11:16:58.793Z",
   "status": "pending",
   "sourceFormat": "livephoto-video",
@@ -15,5 +15,7 @@
   "sourceFilename": "pending/星幕-20261204111656343-1b7bb75f.mp4",
   "sourceBytes": 219256,
   "motionVideoBytes": 219256,
-  "conversionStatus": "processing"
+  "conversionStatus": "ready",
+  "generatedGifUrl": "https://raw.githubusercontent.com/MaddestAlistar/Icon-Review-Queue/main/pending/星幕-20261204111656343-1b7bb75f.gif",
+  "convertedAt": "2026-12-04T11:17:51.289057+00:00"
 }

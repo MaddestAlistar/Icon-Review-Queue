@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-04T11:02:26.020Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "星幕 03",
+  "publishedFilename": "icons/liangyou/submission-20261204110223725-8f747143.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261204110223725-8f747143.png",
+  "publishedAt": "2026-12-04T11:08:26.750Z",
+  "publishedCommit": "f88cb64f94fa36835b4604280506133570157aab",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-04T11:08:32.149Z",
+  "reviewedAt": "2026-12-04T11:08:32.149Z"
 }

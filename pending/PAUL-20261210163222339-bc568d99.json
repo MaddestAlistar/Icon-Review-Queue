@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-10T16:32:24.569Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "PAUL 06",
+  "publishedFilename": "icons/liangyou/submission-20261210163222339-bc568d99.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261210163222339-bc568d99.png",
+  "publishedAt": "2026-12-10T16:34:09.824Z",
+  "publishedCommit": "eb9ce30a2bfd00ca134c7bfb329d83d9187b9ea2",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-10T16:34:15.028Z",
+  "reviewedAt": "2026-12-10T16:34:15.028Z"
 }

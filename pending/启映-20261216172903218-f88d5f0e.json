@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-16T17:29:06.482Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "启映 02",
+  "publishedFilename": "icons/liangyou/submission-20261216172903218-f88d5f0e.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261216172903218-f88d5f0e.png",
+  "publishedAt": "2026-12-16T17:30:04.890Z",
+  "publishedCommit": "9cf323f1eb518819042c17633eb95bd555ea6b95",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-16T17:30:10.568Z",
+  "reviewedAt": "2026-12-16T17:30:10.568Z"
 }

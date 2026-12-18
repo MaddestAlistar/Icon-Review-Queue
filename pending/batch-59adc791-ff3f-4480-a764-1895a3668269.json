@@ -1,0 +1,16 @@
+{
+  "id": "batch-59adc791-ff3f-4480-a764-1895a3668269",
+  "name": "NON11",
+  "author": "黄豆",
+  "notes": "",
+  "kind": "静态",
+  "filename": "pending/batch-59adc791-ff3f-4480-a764-1895a3668269.png",
+  "bytes": 264916,
+  "width": 1024,
+  "height": 1024,
+  "batchId": "cc65a3d9-42ba-43c8-bf82-c2c4b03f05d7",
+  "namesConfirmed": true,
+  "imageDigest": "1bacc793fb9b5db3c3db408ae566cfe4435df68a19c0261361e97f3c2a0a8efb",
+  "status": "pending",
+  "submittedAt": "2026-12-18T01:25:22.226Z"
+}

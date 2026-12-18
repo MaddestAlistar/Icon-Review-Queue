@@ -11,6 +11,14 @@
   "batchId": "cc65a3d9-42ba-43c8-bf82-c2c4b03f05d7",
   "namesConfirmed": true,
   "imageDigest": "f2e9e76b65a096c441242c417f68f6691d84785764477c761e24497ece941df6",
-  "status": "pending",
-  "submittedAt": "2026-12-18T01:24:35.955Z"
+  "status": "approved",
+  "submittedAt": "2026-12-18T01:24:35.955Z",
+  "publishedName": "NON2",
+  "publishedFilename": "icons/liangyou/submission-batch-6c9de85a-e741-41c2-9236-b2d7fd145cf4.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-batch-6c9de85a-e741-41c2-9236-b2d7fd145cf4.png",
+  "publishedAt": "2026-12-18T01:33:29.206Z",
+  "publishedCommit": "bcce305f7d8900e7f10343f960c66fb715cb2a0f",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-18T01:33:34.072Z",
+  "reviewedAt": "2026-12-18T01:33:34.072Z"
 }

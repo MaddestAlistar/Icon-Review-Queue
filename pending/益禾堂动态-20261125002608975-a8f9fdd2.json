@@ -15,7 +15,7 @@
   "width": 320,
   "height": 320,
   "submittedAt": "2026-11-25T00:26:13.858Z",
-  "status": "pending",
+  "status": "approved",
   "sourceFormat": "livephoto-video",
   "motionSource": "uploaded-video",
   "sourceFilename": "pending/益禾堂动态-20261125002608975-a8f9fdd2.mp4",
@@ -23,5 +23,13 @@
   "motionVideoBytes": 6359589,
   "conversionStatus": "ready",
   "generatedGifUrl": "https://raw.githubusercontent.com/MaddestAlistar/Icon-Review-Queue/main/pending/益禾堂动态-20261125002608975-a8f9fdd2.gif",
-  "convertedAt": "2026-11-25T00:27:12.084203+00:00"
+  "convertedAt": "2026-11-25T00:27:12.084203+00:00",
+  "publishedName": "益禾堂动态 03",
+  "publishedFilename": "icons/liangyou/submission-20261125002608975-a8f9fdd2-animated.gif",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261125002608975-a8f9fdd2-animated.gif",
+  "publishedAt": "2026-12-20T19:07:41.937Z",
+  "publishedCommit": "933298fcc7f453fd94c622f01e0480f8e8bd6544",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-20T19:07:44.663Z",
+  "reviewedAt": "2026-12-20T19:07:44.663Z"
 }

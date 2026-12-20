@@ -15,7 +15,7 @@
   "width": 320,
   "height": 320,
   "submittedAt": "2026-11-26T03:32:17.968Z",
-  "status": "approved",
+  "status": "withdrawn",
   "publishedName": "ETFLIX 动态 02",
   "publishedFilename": "icons/liangyou/etflix-animated-02.gif",
   "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/etflix-animated-02.gif",
@@ -23,5 +23,8 @@
   "publishedCommit": "b9ca32c3f9fcf411bcb59a6a2892c16b57cb4dc9",
   "publisherVersion": "2026-10-26.rename-v5",
   "publicationVerifiedAt": "2026-12-20T19:07:14.080Z",
-  "reviewedAt": "2026-12-20T19:07:14.080Z"
+  "reviewedAt": "2026-12-20T19:07:14.080Z",
+  "withdrawnAt": "2026-12-20T19:15:00Z",
+  "withdrawalReason": "identical_duplicate",
+  "duplicateOfFilename": "icons/liangyou/etflix-animated-01.gif"
 }

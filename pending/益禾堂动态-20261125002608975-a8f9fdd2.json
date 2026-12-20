@@ -15,7 +15,7 @@
   "width": 320,
   "height": 320,
   "submittedAt": "2026-11-25T00:26:13.858Z",
-  "status": "approved",
+  "status": "withdrawn",
   "sourceFormat": "livephoto-video",
   "motionSource": "uploaded-video",
   "sourceFilename": "pending/益禾堂动态-20261125002608975-a8f9fdd2.mp4",
@@ -31,5 +31,8 @@
   "publishedCommit": "933298fcc7f453fd94c622f01e0480f8e8bd6544",
   "publisherVersion": "2026-10-26.rename-v5",
   "publicationVerifiedAt": "2026-12-20T19:07:44.663Z",
-  "reviewedAt": "2026-12-20T19:07:44.663Z"
+  "reviewedAt": "2026-12-20T19:07:44.663Z",
+  "withdrawnAt": "2026-12-20T19:15:00Z",
+  "withdrawalReason": "identical_duplicate",
+  "duplicateOfFilename": "icons/liangyou/yihetang-animated-02.gif"
 }

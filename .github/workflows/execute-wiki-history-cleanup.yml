@@ -1,0 +1,114 @@
+name: One-time verified Wiki history cleanup
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/execute-wiki-history-cleanup.yml'
+permissions:
+  contents: write
+concurrency:
+  group: verified-wiki-history-cleanup
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Install verified history filter version
+        run: |
+          python3 -m venv "$RUNNER_TEMP/wiki-filter-env"
+          "$RUNNER_TEMP/wiki-filter-env/bin/pip" install --disable-pip-version-check git-filter-repo==2.47.0
+      - name: Validate backup boundary, preserve tip trees, and update only matching refs atomically
+        shell: bash
+        env:
+          SOURCE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export PATH="$RUNNER_TEMP/wiki-filter-env/bin:$PATH"
+          python3 - <<'PY'
+          import os, pathlib, subprocess as sp, hashlib
+          expected_backup_fingerprint='f0b629e481cf84642e9f31102576d940bd409ba7'
+          raw=["emby-wiki/entries.json","emby-wiki/catalog-overrides.json"]
+          old_docs=[]
+          approval_path='.github/workflows/execute-wiki-history-cleanup.yml'
+          repo=os.environ['GITHUB_REPOSITORY']
+          if repo.lower()!='maddestalistar/icon-review-queue': raise SystemExit('Wrong repository')
+          url='https://github.com/'+repo+'.git'
+          temp=pathlib.Path(os.environ['RUNNER_TEMP'])
+          mirror=temp/'wiki-cleanup.git'
+          def output(*args,cwd=None,env=None):
+              return sp.check_output(args,cwd=cwd,text=True,env=env)
+          def git(*args): return output('git',*args,cwd=mirror)
+          def run(*args,env=None): sp.run(args,cwd=mirror,env=env,check=True)
+          def refs():
+              return dict(row.split() for row in git('for-each-ref','--format=%(refname) %(objectname)','refs/heads','refs/tags').splitlines())
+          def fingerprint(r):
+              raw=''.join(k+' '+v+'\n' for k,v in sorted(r.items())).encode()
+              return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+          def remote_refs():
+              return {ref:sha for sha,ref in (line.split() for line in output('git','ls-remote','--refs',url,'refs/heads/*','refs/tags/*').splitlines())}
+          def trees():
+              return git('for-each-ref','--format=%(refname) %(tree)','refs/heads','refs/tags')
+          sp.run(['git','clone','--mirror',url,str(mirror)],check=True)
+          current=refs()
+          current_main=current.get('refs/heads/main')
+          if current_main!=os.environ['GITHUB_SHA']: raise SystemExit('Main moved after approval; stop')
+          parents=git('show','-s','--format=%P',current_main).split()
+          if len(parents)!=1: raise SystemExit('Approval commit must have one parent')
+          before_approval=dict(current);before_approval['refs/heads/main']=parents[0]
+          if fingerprint(before_approval)!=expected_backup_fingerprint: raise SystemExit('Current refs differ from verified private backup; stop')
+          if git('diff','--name-only',parents[0],current_main).splitlines()!=[approval_path]: raise SystemExit('Approval commit unexpectedly changed project files')
+          if remote_refs()!=current: raise SystemExit('Remote changed before filter; stop')
+          other_refs=git('for-each-ref','--format=%(refname)').splitlines()
+          pull_residue=0
+          for ref in other_refs:
+              if ref.startswith('refs/heads/') or ref.startswith('refs/tags/'): continue
+              if ref.startswith('refs/pull/') and git('log','-1','--format=%H',ref,'--',*raw).strip(): pull_residue+=1
+              git('update-ref','--no-deref','-d',ref)
+          print('Read-only pull refs with known archive history:',pull_residue)
+          before=trees();count_before=int(git('rev-list','--all','--count'))
+          protected=set()
+          for sha in current.values():
+              for row in git('ls-tree','-r',sha).splitlines():
+                  fields=row.split('\t',1)[0].split()
+                  if len(fields)==3 and fields[1]=='blob': protected.add(fields[2])
+          def historical_blobs(paths):
+              if not paths:return set()
+              ids=set()
+              for row in git('log','--all','--format=','--raw','--no-abbrev','--no-renames','--',*paths).splitlines():
+                  if row.startswith(':'): ids.update(x for x in row.split()[2:4] if len(x)==40 and x!='0'*40)
+              return ids
+          raw_ids=historical_blobs(raw)
+          if raw_ids&protected: raise SystemExit('Retired archive content still present at a branch tip; stop')
+          retired=raw_ids|(historical_blobs(old_docs)-protected)
+          ids=temp/'wiki-retired-objects'
+          ids.write_text(''.join(x+'\n' for x in sorted(retired)))
+          args=['git','filter-repo','--force','--prune-empty','never','--prune-degenerate','never','--invert-paths']
+          for path in raw: args+=['--path',path]
+          if retired:args+=['--strip-blobs-with-ids',str(ids)]
+          git('remote','remove','origin')
+          run(*args)
+          if trees()!=before: raise SystemExit('Latest branch trees changed; stop')
+          if int(git('rev-list','--all','--count'))!=count_before: raise SystemExit('Commit count changed unexpectedly; stop')
+          if git('log','--all','--format=%H','--',*raw).strip(): raise SystemExit('Retired paths remain; stop')
+          reachable={row.split(' ',1)[0] for row in git('rev-list','--objects','--all').splitlines()}
+          if reachable&retired: raise SystemExit('Retired objects still reachable; stop')
+          git('fsck','--connectivity-only','--no-dangling')
+          if remote_refs()!=current: raise SystemExit('Remote refs changed during rehearsal; stop')
+          after=refs()
+          if set(after)!=set(current): raise SystemExit('Branch/tag inventory changed; stop')
+          ask=temp/'wiki-git-askpass.sh'
+          ask.write_text('#!/bin/sh\ncase "$1" in *Username*) printf "%s\\n" x-access-token;; *) printf "%s\\n" "$SOURCE_TOKEN";; esac\n')
+          ask.chmod(0o700)
+          env=dict(os.environ,GIT_ASKPASS=str(ask),GIT_TERMINAL_PROMPT='0')
+          # All leases must match. An unsupported/rejected atomic push changes no refs.
+          push=['git','-c','credential.helper=','push','--atomic']
+          for ref,sha in current.items():push.append('--force-with-lease='+ref+':'+sha)
+          push.append(url)
+          push.extend(ref+':'+ref for ref in sorted(after))
+          run(*push,env=env)
+          if remote_refs()!=after: raise SystemExit('Remote verification changed after atomic update')
+          print('HISTORY_CLEANUP_OK: all branch tips identical, historical archive paths and retired blobs absent from rewritten branch/tag history.')
+          print('Refs preserved:',len(after),'commits preserved:',count_before,'retired blobs:',len(retired))
+          PY

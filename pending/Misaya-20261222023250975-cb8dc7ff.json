@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-22T02:32:53.988Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "Misaya",
+  "publishedFilename": "icons/liangyou/submission-20261222023250975-cb8dc7ff.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261222023250975-cb8dc7ff.png",
+  "publishedAt": "2026-12-22T02:33:36.131Z",
+  "publishedCommit": "8a4a563e32c98f5d7e2a9bc2f451e72aa4a21a92",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-22T02:33:41.894Z",
+  "reviewedAt": "2026-12-22T02:33:41.894Z"
 }

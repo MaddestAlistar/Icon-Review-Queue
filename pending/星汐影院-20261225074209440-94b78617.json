@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-25T07:42:12.263Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "星汐影院",
+  "publishedFilename": "icons/liangyou/submission-20261225074209440-94b78617.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261225074209440-94b78617.png",
+  "publishedAt": "2026-12-25T07:44:39.696Z",
+  "publishedCommit": "27c242dc412906b4136e7d667f153b0208514ec8",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-25T07:44:44.760Z",
+  "reviewedAt": "2026-12-25T07:44:44.760Z"
 }

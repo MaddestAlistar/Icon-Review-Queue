@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-25T06:57:55.899Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "大黄蜂 02",
+  "publishedFilename": "icons/liangyou/submission-20261225065753476-347dafbe.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261225065753476-347dafbe.png",
+  "publishedAt": "2026-12-25T06:59:13.888Z",
+  "publishedCommit": "f342beafd1dc59a676cfa51232dfc326da0ae4ad",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-25T06:59:18.336Z",
+  "reviewedAt": "2026-12-25T06:59:18.336Z"
 }

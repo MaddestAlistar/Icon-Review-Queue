@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-28T16:32:25.782Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "墨音有声书",
+  "publishedFilename": "icons/liangyou/submission-20261228163222858-a06b1467.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261228163222858-a06b1467.png",
+  "publishedAt": "2026-12-28T16:36:53.502Z",
+  "publishedCommit": "e09eff9f943e44a15074bdfb7f2a4f8ad1a2354f",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-28T16:36:59.669Z",
+  "reviewedAt": "2026-12-28T16:36:59.669Z"
 }

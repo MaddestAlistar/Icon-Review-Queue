@@ -9,7 +9,7 @@
   "width": 320,
   "height": 320,
   "submittedAt": "2026-12-28T15:49:27.277Z",
-  "status": "pending",
+  "status": "approved",
   "sourceFormat": "livephoto-video",
   "motionSource": "uploaded-video",
   "sourceFilename": "pending/W佬-20261228154925571-93a4d733.mp4",
@@ -17,5 +17,13 @@
   "motionVideoBytes": 144295,
   "conversionStatus": "ready",
   "generatedGifUrl": "https://raw.githubusercontent.com/MaddestAlistar/Icon-Review-Queue/main/pending/W佬-20261228154925571-93a4d733.gif",
-  "convertedAt": "2026-12-28T15:50:46.962405+00:00"
+  "convertedAt": "2026-12-28T15:50:46.962405+00:00",
+  "publishedName": "W佬动态 01",
+  "publishedFilename": "icons/liangyou/submission-20261228154925571-93a4d733-animated.gif",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261228154925571-93a4d733-animated.gif",
+  "publishedAt": "2026-12-28T15:54:23.323Z",
+  "publishedCommit": "336e873244d6623f9890829d844a664166869d68",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-28T15:54:28.020Z",
+  "reviewedAt": "2026-12-28T15:54:28.020Z"
 }

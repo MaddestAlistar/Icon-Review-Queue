@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-28T16:35:46.947Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "Alpha有声书",
+  "publishedFilename": "icons/liangyou/submission-20261228163544198-bd2445df.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261228163544198-bd2445df.png",
+  "publishedAt": "2026-12-28T16:36:36.905Z",
+  "publishedCommit": "965f775e42d12fa68f7d866f65c60bb361a0d9df",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-28T16:36:43.033Z",
+  "reviewedAt": "2026-12-28T16:36:43.033Z"
 }

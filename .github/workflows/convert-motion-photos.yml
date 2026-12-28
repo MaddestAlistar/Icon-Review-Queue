@@ -5,7 +5,9 @@ on:
     paths:
       - 'pending/**'
       - 'scripts/convert_motion_photos.py'
+      - 'scripts/publish_motion_photos.sh'
       - 'scripts/test_motion_photo_conversion.py'
+      - 'scripts/test_publish_motion_photos.py'
       - '.github/workflows/convert-motion-photos.yml'
   schedule:
     # Safety net if a Worker-originated commit did not start a push workflow.
@@ -28,6 +30,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # A queued push may already have been processed by an earlier run.
+          ref: main
           persist-credentials: true
           fetch-depth: 0
       - name: Ensure FFmpeg and FFprobe (retry with Ubuntu-only fallback)
@@ -69,25 +73,9 @@ jobs:
           ffprobe -version
       - name: Verify real JPEG-embedded MP4 converts to an animated GIF
         run: python3 scripts/test_motion_photo_conversion.py
-      - name: Convert embedded video to 320px looping GIF
+      - name: Verify stale and concurrent submissions in isolated Git repositories
+        run: python3 scripts/test_publish_motion_photos.py
+      - name: Convert pending videos and publish GIFs with current review metadata
         env:
           RETRY_FAILED: ${{ inputs.retry_failed || 'false' }}
-        run: python3 scripts/convert_motion_photos.py
-      - name: Save GIF and updated review metadata together
-        run: |
-          set -euo pipefail
-          git add pending/
-          if git diff --staged --quiet; then
-            echo "No pending conversions"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "queue: generate review-ready Motion Photo GIFs"
-          for i in 1 2 3; do
-            git pull --rebase origin main
-            if git push origin HEAD:main; then exit 0; fi
-            sleep 3
-          done
-          echo "::error::Unable to publish conversion results; rerun workflow"
-          exit 1
+        run: bash scripts/publish_motion_photos.sh

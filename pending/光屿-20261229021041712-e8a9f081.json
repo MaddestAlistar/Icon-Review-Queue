@@ -4,10 +4,10 @@
   "author": "黄豆",
   "kind": "动态",
   "notes": "",
-  "filename": "pending/光屿-20261229021041712-e8a9f081.mp4",
-  "bytes": 132726,
-  "width": 0,
-  "height": 0,
+  "filename": "pending/光屿-20261229021041712-e8a9f081.gif",
+  "bytes": 601802,
+  "width": 320,
+  "height": 320,
   "submittedAt": "2026-12-29T02:10:43.582Z",
   "status": "pending",
   "sourceFormat": "livephoto-video",
@@ -15,5 +15,7 @@
   "sourceFilename": "pending/光屿-20261229021041712-e8a9f081.mp4",
   "sourceBytes": 132726,
   "motionVideoBytes": 132726,
-  "conversionStatus": "processing"
+  "conversionStatus": "ready",
+  "generatedGifUrl": "https://raw.githubusercontent.com/MaddestAlistar/Icon-Review-Queue/main/pending/光屿-20261229021041712-e8a9f081.gif",
+  "convertedAt": "2026-12-29T02:11:24.236278+00:00"
 }

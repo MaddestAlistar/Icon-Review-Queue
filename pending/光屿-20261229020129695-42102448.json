@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-29T02:01:31.646Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "光屿",
+  "publishedFilename": "icons/liangyou/submission-20261229020129695-42102448.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261229020129695-42102448.png",
+  "publishedAt": "2026-12-29T02:09:51.572Z",
+  "publishedCommit": "1510cf0f7b32c9a9cac3635d518c6dd1b20ee315",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-29T02:09:56.261Z",
+  "reviewedAt": "2026-12-29T02:09:56.261Z"
 }

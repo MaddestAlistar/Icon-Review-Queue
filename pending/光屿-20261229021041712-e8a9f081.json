@@ -9,7 +9,7 @@
   "width": 320,
   "height": 320,
   "submittedAt": "2026-12-29T02:10:43.582Z",
-  "status": "pending",
+  "status": "approved",
   "sourceFormat": "livephoto-video",
   "motionSource": "uploaded-video",
   "sourceFilename": "pending/光屿-20261229021041712-e8a9f081.mp4",
@@ -17,5 +17,13 @@
   "motionVideoBytes": 132726,
   "conversionStatus": "ready",
   "generatedGifUrl": "https://raw.githubusercontent.com/MaddestAlistar/Icon-Review-Queue/main/pending/光屿-20261229021041712-e8a9f081.gif",
-  "convertedAt": "2026-12-29T02:11:24.236278+00:00"
+  "convertedAt": "2026-12-29T02:11:24.236278+00:00",
+  "publishedName": "光屿动态 01",
+  "publishedFilename": "icons/liangyou/submission-20261229021041712-e8a9f081-animated.gif",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261229021041712-e8a9f081-animated.gif",
+  "publishedAt": "2026-12-29T02:16:43.238Z",
+  "publishedCommit": "c4f0ed05e9319d9fd64823e9dec44a2fe10e16d3",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-29T02:16:47.950Z",
+  "reviewedAt": "2026-12-29T02:16:47.950Z"
 }

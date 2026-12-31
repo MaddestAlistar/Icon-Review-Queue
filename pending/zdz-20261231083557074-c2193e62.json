@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-31T08:35:59.356Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "zdz",
+  "publishedFilename": "icons/liangyou/submission-20261231083557074-c2193e62.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261231083557074-c2193e62.png",
+  "publishedAt": "2026-12-31T08:36:28.868Z",
+  "publishedCommit": "1dd57760afcf10a724572b70c55a8f72c578e96f",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-31T08:36:34.027Z",
+  "reviewedAt": "2026-12-31T08:36:34.027Z"
 }

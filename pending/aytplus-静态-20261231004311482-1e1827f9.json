@@ -15,5 +15,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-31T00:43:13.311Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "aytplus-静态",
+  "publishedFilename": "icons/liangyou/submission-20261231004311482-1e1827f9.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261231004311482-1e1827f9.png",
+  "publishedAt": "2026-12-31T08:36:55.167Z",
+  "publishedCommit": "44ca2a38b257c4699c5fba7141355179710dab0f",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-31T08:37:00.190Z",
+  "reviewedAt": "2026-12-31T08:37:00.190Z"
 }

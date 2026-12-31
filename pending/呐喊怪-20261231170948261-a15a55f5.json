@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2026-12-31T17:09:50.541Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "呐喊怪",
+  "publishedFilename": "icons/liangyou/submission-20261231170948261-a15a55f5.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261231170948261-a15a55f5.png",
+  "publishedAt": "2026-12-31T17:13:18.851Z",
+  "publishedCommit": "5d3a50a938bace62f36b7e90e90eda0415d8199f",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2026-12-31T17:13:23.559Z",
+  "reviewedAt": "2026-12-31T17:13:23.559Z"
 }

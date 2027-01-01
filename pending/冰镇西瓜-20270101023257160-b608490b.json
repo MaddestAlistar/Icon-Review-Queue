@@ -9,5 +9,13 @@
   "width": 1024,
   "height": 1024,
   "submittedAt": "2027-01-01T02:33:00.010Z",
-  "status": "pending"
+  "status": "approved",
+  "publishedName": "bingzhenxigua｜冰镇西瓜",
+  "publishedFilename": "icons/liangyou/submission-20270101023257160-b608490b.png",
+  "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20270101023257160-b608490b.png",
+  "publishedAt": "2027-01-01T02:35:39.278Z",
+  "publishedCommit": "800c7d54fd66d2b1f1f2991995d7deabb1f6ff5a",
+  "publisherVersion": "2026-10-26.rename-v5",
+  "publicationVerifiedAt": "2027-01-01T02:35:44.005Z",
+  "reviewedAt": "2027-01-01T02:35:44.005Z"
 }
